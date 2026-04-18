@@ -1,1 +1,4 @@
 # Narmadhasree48.guthub.io
+##DETAILS
+NAME: NARMAHDA SREE S
+DEPT:B.TECH(AIML)
